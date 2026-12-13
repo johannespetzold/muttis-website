@@ -3,5 +3,6 @@
     "aws-bucket-name": "reitstunde-mobil.de",
     "aws-bucket-region": "eu-central-1",
     "aws-bucket-website": "reitstunde-mobil.de.s3-website.eu-central-1.amazonaws.com",
-    "port": 8857
+    "port": 8857,
+    "cloudfront-distribution-id": "E1L80ZBK5V6TYC"
 }
